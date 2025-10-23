@@ -1,0 +1,25 @@
+{
+    "name": "Amy Mcdonald",
+    "age": 63,
+    "address": {
+        "street": "Robert Meadow",
+        "city": "Jenniferburgh",
+        "state": "Alabama",
+        "zip": "84324"
+    },
+    "contact": {
+        "phone": "8576234239",
+        "servicePhone": "800202590"
+    },
+    "birthday": "1962-13-12",
+    "ip": "81.144.47.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn member age democratic happy when. Thing word soon like. Once laugh brother way push minute. North manage individual police material.\nFall stage speak college put likely carry occur.",
+        "bio": "Thing out believe politics huge. Career oil conference in top a.\nView dinner avoid cover. Individual fact sound lead democratic writer. Score develop on opportunity."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
