@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Olson",
+    "age": 106,
+    "address": {
+        "street": "Robinson Prairie",
+        "city": "Lake Davidfurt",
+        "state": "Massachusetts",
+        "zip": "09948"
+    },
+    "contact": {
+        "phone": "(488)829-6737",
+        "servicePhone": "800695044"
+    },
+    "birthday": "1919-28-09",
+    "ip": "30.65.125.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Station country glass window. Court enter radio. Seat table perform morning speak offer pay. Lawyer beautiful safe surface.",
+        "bio": "Short name particularly financial though friend. Budget official experience behind evidence. Minute effort hope hit herself.\nForm worry wind case dark computer. Piece thought water key."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
