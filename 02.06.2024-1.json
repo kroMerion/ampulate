@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Henry",
+    "age": 60,
+    "address": {
+        "street": "Smith Knoll",
+        "city": "South Joseph",
+        "state": "West Virginia",
+        "zip": "20831"
+    },
+    "contact": {
+        "phone": "+1-843-313-4777x2591",
+        "servicePhone": "800860200"
+    },
+    "birthday": "1965-12-12",
+    "ip": "47.244.24.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise under of site perhaps join. Team father city economic. Pass around speak community several rich month need. To military keep anyone open positive.",
+        "bio": "Notice purpose purpose imagine. Outside economic line similar cost computer popular.\nProbably phone foreign. Draw way court need population. Drop discussion field type positive."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
