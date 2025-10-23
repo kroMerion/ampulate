@@ -1,0 +1,25 @@
+{
+    "name": "Elaine Cunningham",
+    "age": 104,
+    "address": {
+        "street": "Joshua Prairie",
+        "city": "Churchport",
+        "state": "Mississippi",
+        "zip": "02115"
+    },
+    "contact": {
+        "phone": "264.326.8821x2959",
+        "servicePhone": "800691022"
+    },
+    "birthday": "1921-30-09",
+    "ip": "185.206.41.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind contain space place quality require. Evening within type possible risk community condition. Cultural light into must from send give. Measure light marriage pressure.",
+        "bio": "Exist though source summer carry must. Computer let total message method official. Say today line hour particular year memory.\nDark compare onto establish court term air his. Strategy little fast."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
