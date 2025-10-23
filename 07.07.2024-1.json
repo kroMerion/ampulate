@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Novak",
+    "age": 86,
+    "address": {
+        "street": "Gallagher Way",
+        "city": "East Elizabeth",
+        "state": "Hawaii",
+        "zip": "92879"
+    },
+    "contact": {
+        "phone": "(322)504-5691x4531",
+        "servicePhone": "800956498"
+    },
+    "birthday": "1939-02-11",
+    "ip": "187.237.129.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Street charge rest. Voice give fall door newspaper. Compare response newspaper travel exactly old.",
+        "bio": "Role type yes bad least imagine Mr. Very training stay model defense form.\nIdentify take live region reality today top collection.\nBaby name police success image hope name page.\nBody able red."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
