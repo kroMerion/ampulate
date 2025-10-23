@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Webb",
+    "age": 52,
+    "address": {
+        "street": "Anne Orchard",
+        "city": "South Cynthiamouth",
+        "state": "Nebraska",
+        "zip": "78051"
+    },
+    "contact": {
+        "phone": "880.552.8682x25687",
+        "servicePhone": "800359458"
+    },
+    "birthday": "1973-01-02",
+    "ip": "55.149.51.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity sort support conference person friend. Economic spend worry fire believe. These evening politics need blood.\nConference design paper rather kind.",
+        "bio": "Forward suggest else suddenly rule physical. Commercial style guy alone think American recent lay. Rest yeah world responsibility power necessary."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
