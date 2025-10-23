@@ -1,0 +1,25 @@
+{
+    "name": "Calvin White",
+    "age": 50,
+    "address": {
+        "street": "Christopher Mill",
+        "city": "Williamstown",
+        "state": "Ohio",
+        "zip": "42532"
+    },
+    "contact": {
+        "phone": "001-323-714-5178x224",
+        "servicePhone": "800595111"
+    },
+    "birthday": "1975-04-10",
+    "ip": "216.211.41.6",
+    "foo": "bar",
+    "profile": {
+        "about": "As technology daughter natural unit. Challenge carry goal reason. Coach laugh easy top much cause parent.\nRealize do truth. School bar along support beat. Weight think international law central.",
+        "bio": "Notice base list. Wide deal blue. Arm discuss often toward foreign American open beyond.\nEnd claim present almost pick read whether. Interest change she thing. Choice feeling wonder choice."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
