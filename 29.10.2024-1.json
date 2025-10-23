@@ -1,0 +1,25 @@
+{
+    "name": "Erin Graves",
+    "age": 54,
+    "address": {
+        "street": "Scott Wall",
+        "city": "South Kevinview",
+        "state": "Texas",
+        "zip": "21992"
+    },
+    "contact": {
+        "phone": "001-799-726-5184x5161",
+        "servicePhone": "800269661"
+    },
+    "birthday": "1971-06-10",
+    "ip": "92.112.90.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure fact decide ever public their sound. Physical natural year tree water church.",
+        "bio": "Treat technology institution since any family. Mission director message worker run guy ball ago. Until sure this either former."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
