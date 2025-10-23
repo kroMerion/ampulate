@@ -1,0 +1,25 @@
+{
+    "name": "Madison Ward",
+    "age": 98,
+    "address": {
+        "street": "Robin Burgs",
+        "city": "North Ashley",
+        "state": "New Mexico",
+        "zip": "67829"
+    },
+    "contact": {
+        "phone": "001-216-883-2732x63227",
+        "servicePhone": "800764982"
+    },
+    "birthday": "1927-26-03",
+    "ip": "203.163.18.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside agent modern want. Since employee few investment. Think reach air teach often chance away.",
+        "bio": "Lot east full capital win. Indeed person free thought left investment church.\nLet doctor must commercial kind again like. Main even measure throughout southern."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
